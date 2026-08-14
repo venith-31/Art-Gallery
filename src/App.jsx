@@ -1,6 +1,6 @@
 import "./App.css";
 import React from "react";
-import GallerySplash from "./Frontend/Gallerysplash";
+import GallerySplash from "./Frontend/GallerySplash";
 import Home from "./Frontend/Home";
 import Things from "./Frontend/Things";
 import OurPromise from "./Frontend/OurPromise";
