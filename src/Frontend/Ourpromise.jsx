@@ -1,5 +1,5 @@
 import React from "react";
-import "../css/Ourpromise.css";
+import "../css/OurPromise.css";
 
 const steps = [
   {
