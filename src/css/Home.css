@@ -1,0 +1,280 @@
+/* Fonts used to match the screenshot:
+   - Logo (VARIOUS): "Fraunces" (Google Fonts)
+   - Display serif (headline): "Playfair Display" (Google Fonts)
+   - Body / nav / UI: "Inter" (Google Fonts)
+
+   Add these to your index.html <head> (or _document.jsx / index.css):
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&family=Fraunces:wght@400;500;600;700&display=swap" rel="stylesheet">
+*/
+
+:root {
+  --color-cream: #F1ECE3;
+  --color-white: #FFFFFF;
+  --color-dark: #2B2019;
+  --color-dark-soft: #4A3F35;
+  --color-text-muted: #6B6259;
+  --color-border: #E3DCCF;
+  --color-icon-bg: #D9D4CB;
+  --color-dot-bg: #D9D2C4;
+}
+
+.home-page {
+  font-family: 'Inter', sans-serif;
+  color: var(--color-dark);
+  background-color: var(--color-white);
+  width: 100%;
+}
+
+/* Header */
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 40px;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.home-logo {
+  font-family: 'Fraunces', serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+.home-nav {
+  display: flex;
+  gap: 32px;
+}
+
+.home-nav-link {
+    font-family: 'Inter', serif;
+  font-size: 14px;
+  color: var(--color-dark);
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.home-icon-group {
+  display: flex;
+  gap: 12px;
+}
+
+.home-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+  background-color: var(--color-icon-bg);
+}
+
+/* Hero */
+.home-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 340px 340px;
+  gap: 24px;
+  align-items: start;
+  padding: 56px 40px 72px;
+  background-color: var(--color-cream);
+}
+
+.home-hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-right: 24px;
+  min-height: 300px;
+}
+
+.home-headline {
+  font-family: 'Zodiak Variable', serif;
+  font-weight: 500;
+  font-size: 80px;
+  line-height: 1.15;
+  margin: 0 0 20px;
+  color: var(--color-dark);
+}
+
+.home-headline-italic {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.home-hero-text {
+    font-family: 'Inter', serif;
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  max-width: 500px;
+  margin: 0 0 28px;
+}
+
+.home-shop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  border: none;
+  border-radius: 4px;
+  padding: 12px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.home-shop-btn:hover {
+  background-color: var(--color-dark-soft);
+}
+
+.home-arrow {
+  font-size: 14px;
+}
+
+/* Product cards */
+.home-product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-product-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-color: #DAD5CC;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.home-product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.home-plus-btn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  border: none;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-plus-btn:hover {
+  background-color: var(--color-dark-soft);
+}
+
+.home-product-info {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.home-product-name {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.home-product-price {
+  display: inline-block;
+  width: fit-content;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+/* Carousel dots */
+.home-dots {
+  position: absolute;
+  bottom: 24px;
+  right: 40px;
+  display: flex;
+  gap: 6px;
+}
+
+.home-dot {
+  width: 28px;
+  height: 4px;
+  border-radius: 2px;
+  background-color: var(--color-dot-bg);
+}
+
+.home-dot-active {
+  background-color: var(--color-dark);
+}
+
+/* Feature bar */
+.home-feature-bar {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  background-color: var(--color-dark);
+  padding: 22px 40px;
+}
+
+.home-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.home-feature-icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+  background-color: var(--color-white);
+  border-radius: 4px;
+  padding: 2px;
+}
+
+.home-feature-text {
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .home-nav {
+    display: none;
+  }
+
+  .home-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .home-dots {
+    position: static;
+    justify-content: center;
+    margin-top: 24px;
+  }
+}
